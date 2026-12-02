@@ -2,8 +2,6 @@
 
 # Get_Next_Line
 
-<img src="https://skillicons.dev/icons?i=c&theme=dark" width="150"/> 
-
 ## Description
 
 `get_next_line` is a C function that reads a file descriptor and returns its
@@ -20,11 +18,11 @@ Allowed external functions: `read`, `malloc`, `free`.
 
 ### Files
 
-| File                   | Content                                             |
-| ---------------------- | --------------------------------------------------- |
-| `get_next_line.c`      | `get_next_line` and its main helper functions       |
-| `get_next_line_utils.c`| `ft_strlen`, `ft_strchr`, `ft_strjoin`, `ft_substr` |
-| `get_next_line.h`      | Prototypes, includes and the default `BUFFER_SIZE`  |
+| File                  							| Content                                             |
+| ------------------------------------------------- | --------------------------------------------------- |
+| [`get_next_line.c`](get_next_line.c)      		| `get_next_line` and its main helper functions       |
+| [`get_next_line_utils.c`](get_next_line_utils.c)	| `ft_strlen`, `ft_strchr`, `ft_strjoin`, `ft_substr` |
+| [`get_next_line.h`](get_next_line.h)      		| Prototypes, includes and the default `BUFFER_SIZE`  |
 
 ## Algorithm: explanation and justification
 
